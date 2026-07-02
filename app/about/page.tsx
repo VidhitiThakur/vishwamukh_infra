@@ -48,7 +48,7 @@ export default function About() {
 
             <p className="mt-8 text-gray-600 leading-8">
 
-              Vishvamukh Infra Solutions LLP is one of the leading Ready Mix
+              Vishvamukh Infra Solution LLP is one of the leading Ready Mix
               Concrete manufacturers serving Navi Mumbai, Panvel,
               Uran and surrounding industrial regions.
 
@@ -122,7 +122,7 @@ export default function About() {
     </h2>
 
     <p className="text-center text-gray-600 mt-4 max-w-3xl mx-auto">
-      Meet the experienced professionals leading Vishvamukh Infra Solutions LLP
+      Meet the experienced professionals leading Vishvamukh Infra Solution LLP
       with a commitment to quality, innovation and customer satisfaction.
     </p>
 
@@ -154,7 +154,7 @@ export default function About() {
 
           <p className="mt-4 text-gray-600 leading-8">
             With more than 20 years of experience in the Ready Mix Concrete
-            industry, he has led Vishvamukh Infra Solutions LLP with a strong
+            industry, he has led Vishvamukh Infra Solution LLP with a strong
             focus on quality, operational excellence, innovation, and long-term
             customer relationships.
           </p>

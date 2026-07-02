@@ -36,7 +36,7 @@ export default function Home() {
       </h2>
 
       <p className="mt-8 text-gray-600 leading-8">
-        Vishvamukh Infra Solutions LLP is a leading Ready Mix Concrete (RMC)
+        Vishvamukh Infra Solution LLP is a leading Ready Mix Concrete (RMC)
         supplier and infrastructure development company serving Navi Mumbai,
         Panvel, and surrounding regions. With modern batching plants,
         experienced professionals, and a strong commitment to quality,

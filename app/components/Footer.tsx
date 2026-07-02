@@ -16,7 +16,7 @@ export default function Footer() {
           />
 
           <p className="mt-6 text-gray-300 leading-7">
-            Vishvamukh Infra Solutions LLP is a trusted Ready Mix Concrete
+            Vishvamukh Infra Solution LLP is a trusted Ready Mix Concrete
             supplier providing reliable concrete solutions for residential,
             commercial and industrial projects.
           </p>
@@ -106,12 +106,9 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
 
           <p className="text-gray-400">
-            © 2026 Vishvamukh Infra Solutions LLP. All Rights Reserved.
+            © 2026 Vishvamukh Infra Solution LLP. All Rights Reserved.
           </p>
 
-          <p className="text-gray-400 mt-3 md:mt-0">
-            Designed & Developed by DigiFine Academy
-          </p>
 
         </div>
 

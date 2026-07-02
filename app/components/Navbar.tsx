@@ -65,7 +65,7 @@ export default function Navbar() {
                 scroll ? "text-gray-600" : "text-gray-200"
               }`}
             >
-              Solutions LLP
+              Solution LLP
             </p>
           </div>
 
